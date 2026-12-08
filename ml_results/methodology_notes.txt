@@ -1,0 +1,6 @@
+RQ1: Monthly commit counts from complete first-parent commit metadata.
+RQ2: Framework changes inferred from monthly dependency manifest snapshots; intermediate changes may be missed.
+RQ3/RQ4: Detailed changes from evenly spaced monthly commit samples, not all commits.
+Sampling is deterministic but not random. Commit proportions may not represent project-wide frequencies without weighting.
+Model classification is heuristic and requires manual validation.
+Dependency parsing is approximate and does not cover every package format.

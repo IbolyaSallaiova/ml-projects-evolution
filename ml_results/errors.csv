@@ -1,0 +1,90 @@
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+microsoft/DeepSpeed,"fatal: unable to access 'https://github.com/microsoft/DeepSpeed.git/': SSL connection timeout
+fatal: could not fetch 1abf851b38049be18ab46c68b07d6a69ab9c358c from promisor remote"
+EleutherAI/gpt-neox,fatal: could not fetch b3bb8c8f539ffc883ef593982dc9d04a743250a7 from promisor remote
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+ultralytics/yolov5,"fatal: unable to access 'https://github.com/ultralytics/yolov5.git/': Could not resolve host: github.com
+fatal: could not fetch ea11ca1f8590b9c1022c8f0919b9d070206470d5 from promisor remote"
+facebookresearch/detectron2,Git clone failed
+facebookresearch/segment-anything,Git clone failed
+facebookresearch/sam2,Git clone failed
+opencv/opencv,Git clone failed
+keras-team/keras-cv,Git clone failed
+rwightman/timm,Git clone failed
+openai/CLIP,Git clone failed
+mlfoundations/open_clip,Git clone failed
+openai/whisper,Git clone failed
+SYSTRAN/faster-whisper,Git clone failed
+ggml-org/whisper.cpp,Git clone failed
+coqui-ai/TTS,Git clone failed
+espnet/espnet,Git clone failed
+asteroid-team/asteroid,"error: RPC failed; curl 55 Failed sending data to the peer
+fatal: expected 'packfile'
+fatal: could not fetch da445a4e7076a08641545ec4219cfd627c67fc79 from promisor remote"
+librec/librec,Git clone failed
+google-deepmind/open_spiel,"fatal: unable to access 'https://github.com/google-deepmind/open_spiel.git/': Recv failure: Connection was reset
+fatal: could not fetch 4b0855f7e0c915642f681c28a154e841cd7e71d3 from promisor remote"
+Farama-Foundation/Gymnasium,Git clone failed
+google-deepmind/acme,Git clone failed
+google-deepmind/dm_control,Git clone failed
+mlflow/mlflow,Git clone failed
+kubeflow/kubeflow,Git clone failed
+bentoml/BentoML,Git clone failed
+SeldonIO/seldon-core,Git clone failed
+iterative/dvc,Git clone failed
+feast-dev/feast,Git clone failed
+wandb/wandb,Git clone failed
+onnx/onnx,Git clone failed
+microsoft/onnxruntime,Git clone failed
+vllm-project/vllm,Git clone failed
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+ultralytics/yolov5,"fatal: unable to access 'https://github.com/ultralytics/yolov5.git/': Could not resolve host: github.com
+fatal: could not fetch ea11ca1f8590b9c1022c8f0919b9d070206470d5 from promisor remote"
+facebookresearch/detectron2,Git clone failed
+facebookresearch/segment-anything,Git clone failed
+facebookresearch/sam2,Git clone failed
+opencv/opencv,Git clone failed
+keras-team/keras-cv,Git clone failed
+rwightman/timm,Git clone failed
+openai/CLIP,Git clone failed
+mlfoundations/open_clip,Git clone failed
+openai/whisper,Git clone failed
+SYSTRAN/faster-whisper,Git clone failed
+ggml-org/whisper.cpp,Git clone failed
+coqui-ai/TTS,Git clone failed
+espnet/espnet,Git clone failed
+asteroid-team/asteroid,"fatal: unable to access 'https://github.com/asteroid-team/asteroid.git/': Could not resolve host: github.com
+fatal: could not fetch da445a4e7076a08641545ec4219cfd627c67fc79 from promisor remote"
+librec/librec,Git clone failed
+google-deepmind/open_spiel,"fatal: unable to access 'https://github.com/google-deepmind/open_spiel.git/': Could not resolve host: github.com
+fatal: could not fetch 4b0855f7e0c915642f681c28a154e841cd7e71d3 from promisor remote"
+Farama-Foundation/Gymnasium,Git clone failed
+google-deepmind/acme,Git clone failed
+google-deepmind/dm_control,Git clone failed
+mlflow/mlflow,Git clone failed
+kubeflow/kubeflow,Git clone failed
+bentoml/BentoML,Git clone failed
+SeldonIO/seldon-core,Git clone failed
+iterative/dvc,Git clone failed
+feast-dev/feast,Git clone failed
+wandb/wandb,Git clone failed
+onnx/onnx,Git clone failed
+microsoft/onnxruntime,Git clone failed
+vllm-project/vllm,Git clone failed
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+opencv/opencv,"fatal: unable to access 'https://github.com/opencv/opencv.git/': SSL connection timeout
+fatal: could not fetch 867cee9b46f339156a85a7140d070a6c36d30a1c from promisor remote"
+librec/librec,Git clone failed
+Farama-Foundation/Gymnasium,"error: RPC failed; curl 55 Failed sending data to the peer
+fatal: expected 'packfile'
+fatal: could not fetch d5307a1582ccb54420c8c8d81834553934240f8e from promisor remote"
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+librec/librec,Git clone failed
+auto-sklearn/auto-sklearn,Git clone failed
+sentence-transformers/sentence-transformers,Git clone failed
+librec/librec,Git clone failed
